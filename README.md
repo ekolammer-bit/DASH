@@ -1,7 +1,7 @@
 # DASH: Dual-stage prompting for Bias Mitigation and Support-Aware Adaptation in Heterophilous Few-Shot Node Classification
 
 <div align="center">
-  <img src="figs/framework.svg" alt="framework" width="80%"/>
+  <img src="framework.png" alt="framework" width="80%"/>
   <p><b></b>framework</p>
 </div>
 

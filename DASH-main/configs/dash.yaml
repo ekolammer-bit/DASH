@@ -1,0 +1,279 @@
+Cora:
+  seed: 1234
+  model:
+    hidden_dim: 128
+    projection_dim: 128
+    activation: relu
+    num_layers: 2
+  augmentation:
+    drop_edge_rate_1: 0.6
+    drop_edge_rate_2: 0.6
+    drop_feature_rate_1: 0.6
+    drop_feature_rate_2: 0.6
+  pretrain_prompt:
+    alpha: 0.1
+    temperature: 0.5
+    regularization_weight: 1.0e-05
+  pretrain:
+    learning_rate: 0.0005
+    weight_decay: 1.0e-05
+    contrastive_temperature: 0.4
+    epochs: 10000
+    patience: 10
+    eval_interval: 50
+    runs: 10
+  task_adapter:
+    temperature: 0.5
+    steps: 50
+    learning_rate: 0.01
+    weight_decay: 0.0001
+  episode:
+    n_way: 5
+    k_shot: 1
+    m_query: 10
+    test_tasks: 50
+
+CiteSeer:
+  seed: 1234
+  model:
+    hidden_dim: 256
+    projection_dim: 256
+    activation: prelu
+    num_layers: 2
+  augmentation:
+    drop_edge_rate_1: 0.6
+    drop_edge_rate_2: 0.6
+    drop_feature_rate_1: 0.6
+    drop_feature_rate_2: 0.6
+  pretrain_prompt:
+    alpha: 0.1
+    temperature: 0.5
+    regularization_weight: 1.0e-05
+  pretrain:
+    learning_rate: 0.001
+    weight_decay: 1.0e-05
+    contrastive_temperature: 0.9
+    epochs: 10000
+    patience: 10
+    eval_interval: 50
+    runs: 10
+  task_adapter:
+    temperature: 0.5
+    steps: 50
+    learning_rate: 0.01
+    weight_decay: 0.0001
+  episode:
+    n_way: 5
+    k_shot: 1
+    m_query: 10
+    test_tasks: 50
+
+Wisconsin:
+  seed: 1234
+  model:
+    hidden_dim: 128
+    projection_dim: 128
+    activation: relu
+    num_layers: 2
+  augmentation:
+    drop_edge_rate_1: 0.4
+    drop_edge_rate_2: 0.2
+    drop_feature_rate_1: 0.2
+    drop_feature_rate_2: 0.3
+  pretrain_prompt:
+    alpha: 0.4
+    temperature: 0.5
+    regularization_weight: 1.0e-05
+  pretrain:
+    learning_rate: 0.001
+    weight_decay: 0.0001
+    contrastive_temperature: 0.7
+    epochs: 3000
+    patience: 10
+    eval_interval: 50
+    runs: 10
+  task_adapter:
+    temperature: 0.5
+    steps: 50
+    learning_rate: 0.005
+    weight_decay: 0.0001
+  episode:
+    n_way: 4
+    k_shot: 1
+    m_query: 10
+    test_tasks: 50
+
+Cornell:
+  seed: 1234
+  model:
+    hidden_dim: 128
+    projection_dim: 128
+    activation: relu
+    num_layers: 2
+  augmentation:
+    drop_edge_rate_1: 0.4
+    drop_edge_rate_2: 0.2
+    drop_feature_rate_1: 0.3
+    drop_feature_rate_2: 0.3
+  pretrain_prompt:
+    alpha: 0.4
+    temperature: 0.5
+    regularization_weight: 1.0e-05
+  pretrain:
+    learning_rate: 0.002
+    weight_decay: 0.0001
+    contrastive_temperature: 0.1
+    epochs: 3000
+    patience: 10
+    eval_interval: 50
+    runs: 10
+  task_adapter:
+    temperature: 0.5
+    steps: 20
+    learning_rate: 0.01
+    weight_decay: 0.0001
+  episode:
+    n_way: 5
+    k_shot: 1
+    m_query: 10
+    test_tasks: 50
+
+Texas:
+  seed: 1234
+  model:
+    hidden_dim: 128
+    projection_dim: 128
+    activation: relu
+    num_layers: 2
+  augmentation:
+    drop_edge_rate_1: 0.4
+    drop_edge_rate_2: 0.2
+    drop_feature_rate_1: 0.2
+    drop_feature_rate_2: 0.3
+  pretrain_prompt:
+    alpha: 0.3
+    temperature: 0.5
+    regularization_weight: 1.0e-05
+  pretrain:
+    learning_rate: 0.001
+    weight_decay: 0.0001
+    contrastive_temperature: 0.7
+    epochs: 3000
+    patience: 10
+    eval_interval: 50
+    runs: 10
+  task_adapter:
+    temperature: 0.5
+    steps: 20
+    learning_rate: 0.01
+    weight_decay: 0.0001
+  episode:
+    n_way: 4
+    k_shot: 1
+    m_query: 10
+    test_tasks: 50
+
+chameleon:
+  seed: 1234
+  model:
+    hidden_dim: 256
+    projection_dim: 256
+    activation: relu
+    num_layers: 2
+  augmentation:
+    drop_edge_rate_1: 0.6
+    drop_edge_rate_2: 0.6
+    drop_feature_rate_1: 0.6
+    drop_feature_rate_2: 0.6
+  pretrain_prompt:
+    alpha: 0.3
+    temperature: 0.5
+    regularization_weight: 1.0e-05
+  pretrain:
+    learning_rate: 0.0005
+    weight_decay: 1.0e-05
+    contrastive_temperature: 0.9
+    epochs: 6000
+    patience: 10
+    eval_interval: 50
+    runs: 10
+  task_adapter:
+    temperature: 0.5
+    steps: 50
+    learning_rate: 0.02
+    weight_decay: 0.0001
+  episode:
+    n_way: 5
+    k_shot: 1
+    m_query: 10
+    test_tasks: 50
+
+Squirrel:
+  seed: 1234
+  model:
+    hidden_dim: 256
+    projection_dim: 256
+    activation: relu
+    num_layers: 2
+  augmentation:
+    drop_edge_rate_1: 0.6
+    drop_edge_rate_2: 0.6
+    drop_feature_rate_1: 0.6
+    drop_feature_rate_2: 0.6
+  pretrain_prompt:
+    alpha: 0.3
+    temperature: 0.5
+    regularization_weight: 1.0e-05
+  pretrain:
+    learning_rate: 0.001
+    weight_decay: 1.0e-05
+    contrastive_temperature: 0.3
+    epochs: 6000
+    patience: 10
+    eval_interval: 50
+    runs: 10
+  task_adapter:
+    temperature: 0.5
+    steps: 50
+    learning_rate: 0.005
+    weight_decay: 0.0001
+  episode:
+    n_way: 5
+    k_shot: 1
+    m_query: 10
+    test_tasks: 50
+
+Actor:
+  seed: 1234
+  model:
+    hidden_dim: 256
+    projection_dim: 256
+    activation: relu
+    num_layers: 2
+  augmentation:
+    drop_edge_rate_1: 0.4
+    drop_edge_rate_2: 0.2
+    drop_feature_rate_1: 0.4
+    drop_feature_rate_2: 0.3
+  pretrain_prompt:
+    alpha: 0.6
+    temperature: 0.5
+    regularization_weight: 1.0e-05
+  pretrain:
+    learning_rate: 0.001
+    weight_decay: 1.0e-05
+    contrastive_temperature: 0.3
+    epochs: 6000
+    patience: 10
+    eval_interval: 50
+    runs: 10
+  task_adapter:
+    temperature: 0.5
+    steps: 50
+    learning_rate: 0.005
+    weight_decay: 0.0001
+  episode:
+    n_way: 5
+    k_shot: 1
+    m_query: 10
+    test_tasks: 50

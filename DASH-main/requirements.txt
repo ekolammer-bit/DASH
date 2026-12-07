@@ -1,0 +1,27 @@
+# DASH runtime dependencies
+#
+# Verified environment:
+#   Python 3.12.3
+#   PyTorch 2.2.1 + CUDA 12.1
+#   PyTorch Geometric 2.5.3
+#   torch-scatter 2.1.2 (built for PyTorch 2.2 and CUDA 12.1)
+#
+# Python 3.10-3.12 is recommended. Install a PyTorch build compatible with
+# the CUDA version available on the target machine before installing
+# torch-scatter. CPU-only PyTorch is also supported.
+
+# Numerical operations and episodic evaluation.
+numpy>=1.26,<2.0
+
+# Loading the experiment configuration in configs/dash.yaml.
+PyYAML>=6.0,<7.0
+
+# Neural-network training and CUDA execution.
+torch>=2.2,<2.3
+
+# Graph datasets, FAConv, graph augmentation, and graph utilities.
+torch-geometric>=2.5,<2.6
+
+# Segment-wise aggregation and softmax used by the pretraining prompt.
+# Its binary build must match the installed PyTorch and CUDA versions.
+torch-scatter>=2.1,<2.2
